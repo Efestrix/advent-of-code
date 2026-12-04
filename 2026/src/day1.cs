@@ -6,7 +6,7 @@ namespace advent1
         {
             Dictionary<int, int> listIDs = new Dictionary<int, int>();
 
-            string[] lines = File.ReadAllLines("C:\\Users\\jacob\\OneDrive\\Desktop\\input_day1.txt");
+            string[] lines = File.ReadAllLines("input.txt");
 
             for (int i = 0; i < lines.Length; i++)
             {
@@ -31,12 +31,8 @@ namespace advent1
             int result = 1;
 
             foreach (var item in topThree)
-            {
-                Console.WriteLine($"ID {item.Key}, Count: {item.Value}");
                 result *= item.Key;
-            }
 
-            Console.WriteLine($"The result is: {result}");
         }
     }
 }
